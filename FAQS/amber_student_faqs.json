@@ -1,0 +1,362 @@
+[
+  {
+    "service": "Student Flight Booking",
+    "faqs": [
+      {
+        "q": "Can I book tickets online?",
+        "a": " Yes, tickets can be booked online by registering on any of our partner’s websites. How will I know if my flight was booked? You will receive an email and SMS from one of our partners once you have booked with them How will I receive my e-ticket details? You’ll receive your e-ticket details at the email address you gave to the partner when you made your reservation"
+      },
+      {
+        "q": "Can I book tickets online?",
+        "a": ""
+      },
+      {
+        "q": "Yes, tickets can be booked online by registering on any of our partner’s websites.",
+        "a": ""
+      },
+      {
+        "q": "How will I know if my flight was booked?",
+        "a": ""
+      },
+      {
+        "q": "You will receive an email and SMS from one of our partners once you have booked with them",
+        "a": ""
+      },
+      {
+        "q": "How will I receive my e-ticket details?",
+        "a": ""
+      },
+      {
+        "q": "You’ll receive your e-ticket details at the email address you gave to the partner when you made your reservation",
+        "a": ""
+      }
+    ]
+  },
+  {
+    "service": "Food & Lifestyle",
+    "faqs": [
+      {
+        "q": "Frequently Asked Questions (FAQs)",
+        "a": "How do I sign up for a lifestyle student discount? Using your student credentials, you can sign up for a lifestyle student discount on the website or the mobile app. Which credentials/documents do I need to sign up? To sign up, you need a valid student ID (email and password) and enter your university’s name and country to access student lifestyle discounts. Why am I unable to sign up for lifestyle student discounts? Being unable to sign up for lifestyle student discounts can have two reasons - either your university is not listed or recognised or has not partnered with the service provider, or you have completed your graduation, and you are no longer a student."
+      },
+      {
+        "q": "How do I sign up for a lifestyle student discount?",
+        "a": ""
+      },
+      {
+        "q": "Using your student credentials, you can sign up for a lifestyle student discount on the website or the mobile app.",
+        "a": ""
+      },
+      {
+        "q": "Which credentials/documents do I need to sign up?",
+        "a": ""
+      },
+      {
+        "q": "To sign up, you need a valid student ID (email and password) and enter your university’s name and country to access student lifestyle discounts.",
+        "a": ""
+      },
+      {
+        "q": "Why am I unable to sign up for lifestyle student discounts?",
+        "a": ""
+      },
+      {
+        "q": "Being unable to sign up for lifestyle student discounts can have two reasons - either your university is not listed or recognised or has not partnered with the service provider, or you have completed your graduation, and you are no longer a student.",
+        "a": ""
+      },
+      {
+        "q": "Show More (1)",
+        "a": ""
+      }
+    ]
+  },
+  {
+    "service": "Student Guarantor",
+    "faqs": [
+      {
+        "q": "Frequently Asked Questions (FAQs)",
+        "a": "What does a Guarantor do? You can secure your property and pay your rent in instalments rather than upfront if you have a guarantor Why do I need a UK guarantor? If you don’t have access to an eligible guarantor, you will have to pay all your rent in advance What is a Co-signer? As part of the application process, you have to provide details of a co-signer. This individual is usually a family member or another individual who is prepared to fulfil this role"
+      },
+      {
+        "q": "What does a Guarantor do?",
+        "a": ""
+      },
+      {
+        "q": "You can secure your property and pay your rent in instalments rather than upfront if you have a guarantor",
+        "a": ""
+      },
+      {
+        "q": "Why do I need a UK guarantor?",
+        "a": ""
+      },
+      {
+        "q": "If you don’t have access to an eligible guarantor, you will have to pay all your rent in advance",
+        "a": ""
+      },
+      {
+        "q": "What is a Co-signer?",
+        "a": ""
+      },
+      {
+        "q": "As part of the application process, you have to provide details of a co-signer. This individual is usually a family member or another individual who is prepared to fulfil this role",
+        "a": ""
+      },
+      {
+        "q": "Show More (1)",
+        "a": ""
+      }
+    ]
+  },
+  {
+    "service": "Overseas SIM Card",
+    "faqs": [
+      {
+        "q": "Frequently Asked Questions (FAQs)",
+        "a": "What documents are required to buy a SIM card? Some documents that may be required while purchasing a SIM card are your passport, visa and plane tickets. Which countries will be covered under the phone plan? Most of our partners offer Global Sim Plans that cover over 200 countries via 600+ networks for the remaining countries. Some of the countries covered are USA, Canada, Mexico, Europe, UK, China, Hong Kong, Thailand, and Malaysia."
+      },
+      {
+        "q": "What documents are required to buy a SIM card?",
+        "a": ""
+      },
+      {
+        "q": "Some documents that may be required while purchasing a SIM card are your passport, visa and plane tickets.",
+        "a": ""
+      },
+      {
+        "q": "Which countries will be covered under the phone plan?",
+        "a": ""
+      },
+      {
+        "q": "Most of our partners offer Global Sim Plans that cover over 200 countries via 600+ networks for the remaining countries. Some of the countries covered are USA, Canada, Mexico, Europe, UK, China, Hong Kong, Thailand, and Malaysia.",
+        "a": ""
+      }
+    ]
+  },
+  {
+    "service": "Airport Pickup",
+    "faqs": [
+      {
+        "q": "Frequently Asked Questions (FAQs)",
+        "a": "How can I make a booking? You can make a booking through our partner's booking engine Will I receive any confirmation emails? You can expect to receive a Welcome Email, Journey Acknowledgement, Journey Details and Pickup Instructions and Receipt Will I incur any extra charges if my plane is delayed? Most of our partners personally check your flight details to ensure you are not left waiting if flight times are changed"
+      },
+      {
+        "q": "How can I make a booking?",
+        "a": ""
+      },
+      {
+        "q": "You can make a booking through our partner's booking engine",
+        "a": ""
+      },
+      {
+        "q": "Will I receive any confirmation emails?",
+        "a": ""
+      },
+      {
+        "q": "You can expect to receive a Welcome Email, Journey Acknowledgement, Journey Details and Pickup Instructions and Receipt",
+        "a": ""
+      },
+      {
+        "q": "Will I incur any extra charges if my plane is delayed?",
+        "a": ""
+      },
+      {
+        "q": "Most of our partners personally check your flight details to ensure you are not left waiting if flight times are changed",
+        "a": ""
+      }
+    ]
+  },
+  {
+    "service": "Forex and Remittances",
+    "faqs": [
+      {
+        "q": "Frequently Asked Questions (FAQs)",
+        "a": "How will I know once my order is confirmed? Once you complete your order with one of our partners, they will send you a confirmation email. What does pay on delivery mean? Pay on delivery means that you don't have to pay anything until you receive your forex products"
+      },
+      {
+        "q": "How will I know once my order is confirmed?",
+        "a": ""
+      },
+      {
+        "q": "Once you complete your order with one of our partners, they will send you a confirmation email.",
+        "a": ""
+      },
+      {
+        "q": "What does pay on delivery mean?",
+        "a": ""
+      },
+      {
+        "q": "Pay on delivery means that you don't have to pay anything until you receive your forex products",
+        "a": ""
+      }
+    ]
+  },
+  {
+    "service": "Student Bank Account",
+    "faqs": [
+      {
+        "q": "Frequently Asked Questions (FAQs)",
+        "a": "How old do I need to be to open a bank account? You must be 18 years or older to be able to open a bank account. Will I be charged any fees? Some of our partners may charge fees depending on the services you have chosen"
+      },
+      {
+        "q": "How old do I need to be to open a bank account?",
+        "a": ""
+      },
+      {
+        "q": "You must be 18 years or older to be able to open a bank account.",
+        "a": ""
+      },
+      {
+        "q": "Will I be charged any fees?",
+        "a": ""
+      },
+      {
+        "q": "Some of our partners may charge fees depending on the services you have chosen",
+        "a": ""
+      }
+    ]
+  },
+  {
+    "service": "Student Loan",
+    "faqs": [
+      {
+        "q": "Frequently Asked Questions (FAQs)",
+        "a": "Who can be a cosigner? A cosigner can be a parent, relative, spouse, friend or anyone else who is willing to sign. Can I search for options with little or no credit? Yes, our partners' mission is to help those with little or no credit find a loan"
+      },
+      {
+        "q": "Who can be a cosigner?",
+        "a": ""
+      },
+      {
+        "q": "A cosigner can be a parent, relative, spouse, friend or anyone else who is willing to sign.",
+        "a": ""
+      },
+      {
+        "q": "Can I search for options with little or no credit?",
+        "a": ""
+      },
+      {
+        "q": "Yes, our partners' mission is to help those with little or no credit find a loan",
+        "a": ""
+      }
+    ]
+  },
+  {
+    "service": "Courses & Internships",
+    "faqs": [
+      {
+        "q": "Frequently Asked Questions (FAQs)",
+        "a": "What happens after I have registered? After registration with one of our partners, you can actively use all the services they offer. You will be kept up to date with all the jobs matching your profile which will be sent to you via email or you can view it online as well. After registering, how will I know of new jobs that match my profile? To keep you updated with job offers that suit your profile, you will be automatically notified via email on a daily or weekly basis depending on what you choose."
+      },
+      {
+        "q": "What happens after I have registered?",
+        "a": ""
+      },
+      {
+        "q": "After registration with one of our partners, you can actively use all the services they offer. You will be kept up to date with all the jobs matching your profile which will be sent to you via email or you can view it online as well.",
+        "a": ""
+      },
+      {
+        "q": "After registering, how will I know of new jobs that match my profile?",
+        "a": ""
+      },
+      {
+        "q": "To keep you updated with job offers that suit your profile, you will be automatically notified via email on a daily or weekly basis depending on what you choose.",
+        "a": ""
+      }
+    ]
+  },
+  {
+    "service": "Student Wellness",
+    "faqs": [
+      {
+        "q": "Frequently Asked Questions (FAQs)",
+        "a": "Which services help with maintaining student wellness? Services like online mental health support, therapy sessions with mental health experts, student health and travel insurance, student discounts on health and wellbeing products such as fitness equipment, and nutritional supplements, and access to counselling are some examples of services that help with maintaining student wellness. You can find these services in the amber+ student wellness section. What is student wellness, and why is it important? Student well-being refers to the overall health and happiness of students, encompassing physical, mental, and emotional aspects. It is important because it directly impacts academic performance, personal development, and overall quality of life. Prioritizing student well-being fosters a positive learning environment and enhances student success. What does student insurance cover? Student insurance typically covers a range of risks commonly faced by students, including medical emergencies, accidents, travel mishaps, and loss or damage to personal belongings."
+      },
+      {
+        "q": "Which services help with maintaining student wellness?",
+        "a": ""
+      },
+      {
+        "q": "Services like online mental health support, therapy sessions with mental health experts, student health and travel insurance, student discounts on health and wellbeing products such as fitness equipment, and nutritional supplements, and access to counselling are some examples of services that help with maintaining student wellness. You can find these services in the amber+ student wellness section.",
+        "a": ""
+      },
+      {
+        "q": "What is student wellness, and why is it important?",
+        "a": ""
+      },
+      {
+        "q": "Student well-being refers to the overall health and happiness of students, encompassing physical, mental, and emotional aspects. It is important because it directly impacts academic performance, personal development, and overall quality of life. Prioritizing student well-being fosters a positive learning environment and enhances student success.",
+        "a": ""
+      },
+      {
+        "q": "What does student insurance cover?",
+        "a": ""
+      },
+      {
+        "q": "Student insurance typically covers a range of risks commonly faced by students, including medical emergencies, accidents, travel mishaps, and loss or damage to personal belongings.",
+        "a": ""
+      },
+      {
+        "q": "Show More (2)",
+        "a": ""
+      }
+    ]
+  },
+  {
+    "service": "Luggage Shipping",
+    "faqs": [
+      {
+        "q": "Frequently Asked Questions (FAQs)",
+        "a": "Do I need to weigh/measure my items? Yes! After getting a quote, you will be immediately be asked for your items’ size and weight during the booking process with our partner Can I include batteries in my shipment? No, batteries are prohibited items, and our partners do not advise sending these on any of our services regardless of the type of battery. How should your items be packaged? Your items can be packed either in suitcases or sturdy cardboard boxes."
+      },
+      {
+        "q": "Do I need to weigh/measure my items?",
+        "a": ""
+      },
+      {
+        "q": "Yes! After getting a quote, you will be immediately be asked for your items’ size and weight during the booking process with our partner",
+        "a": ""
+      },
+      {
+        "q": "Can I include batteries in my shipment?",
+        "a": ""
+      },
+      {
+        "q": "No, batteries are prohibited items, and our partners do not advise sending these on any of our services regardless of the type of battery.",
+        "a": ""
+      },
+      {
+        "q": "How should your items be packaged?",
+        "a": ""
+      },
+      {
+        "q": "Your items can be packed either in suitcases or sturdy cardboard boxes.",
+        "a": ""
+      }
+    ]
+  },
+  {
+    "service": "Student Essential Kit",
+    "faqs": [
+      {
+        "q": "Frequently Asked Questions (FAQs)",
+        "a": "When should I place my order? You can order now and select a delivery date according to your arrival. Can I track my order? Most of our partners have a live tracking system, that will update you on when your parcel will reach you"
+      },
+      {
+        "q": "When should I place my order?",
+        "a": ""
+      },
+      {
+        "q": "You can order now and select a delivery date according to your arrival.",
+        "a": ""
+      },
+      {
+        "q": "Can I track my order?",
+        "a": ""
+      },
+      {
+        "q": "Most of our partners have a live tracking system, that will update you on when your parcel will reach you",
+        "a": ""
+      }
+    ]
+  }
+]
